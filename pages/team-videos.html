@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Media Gallery – Southern Tigers</title>
+  <link rel="stylesheet" href="../css/bodystyle.css">
+  <style>
+    body {
+      font-family: sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #003366;
+      color: #fff;
+      padding: 1em;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+      padding: 20px;
+    }
+
+    .gallery video, .gallery img {
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+    }
+
+    .lightbox {
+      display: none;
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.85);
+      justify-content: center;
+      align-items: center;
+      z-index: 1000;
+    }
+.lightbox video {
+  width: 90vw;            
+  max-width: 960px;        
+  height: auto;           
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(255,255,255,0.5);
+  object-fit: contain;
+}
+
+    footer {
+      text-align: center;
+      padding: 1em;
+      background: #003366;
+      color: #fff;
+      margin-top: 20px;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin: 10px;
+      color: #003366;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+   <header>
+    <div class="logo">
+      <img src="../images/southern-tigers-logo.png" alt="Southern Tigers Logo">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="team-roster.html">Team</a></li>
+        <li><a href="community.html">Community</a></li>
+        <li><a href="fan-zone.html">Fan Club</a></li>
+        <li><a href="Achievements.html">Achievements</a></li>
+        <li><a href="team-videos.html">Video</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+        <li><a href="DrillsAndRules.html">Drills And Rules</a></li>
+        <li><a href="join.html">Join</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <a href="fan-zone.html" class="back-link">← Back to Fan Zone</a>
+
+  <div class="gallery">
+  <video src="../videos/match1.mp4" poster="../images/video1.jpg" controls muted playsinline></video>
+  <video src="../videos/training.mp4" poster="../images/video2.jpg" controls muted playsinline></video>
+  <video src="../videos/training2.mp4" poster="../images/video3.jpg" controls muted playsinline></video>
+  <video src="../videos/match2.mp4" poster="../images/video4.jpg" controls muted playsinline></video>
+  <video src="../videos/highlights.mp4" poster="../images/video5.jpg" controls muted playsinline></video>
+  <video src="../videos/training3.mp4" poster="../images/video6.jpg" controls muted playsinline></video>
+</div>
+
+  <div class="lightbox" id="videoLightbox">
+    <video controls id="lightboxVideo"></video>
+  </div>
+
+  <footer>
+    🎥 Relive the action. Experience every dunk, pass, and cheer!
+  </footer>
+
+  <script>
+    const lightbox = document.getElementById('videoLightbox');
+    const lightboxVideo = document.getElementById('lightboxVideo');
+    const thumbnails = document.querySelectorAll('.gallery img');
+
+    thumbnails.forEach(thumb => {
+      thumb.addEventListener('click', () => {
+        const videoSrc = thumb.getAttribute('data-video');
+        lightboxVideo.src = videoSrc;
+        lightbox.style.display = 'flex';
+      });
+    });
+
+    lightbox.addEventListener('click', (e) => {
+      if (e.target !== lightboxVideo) {
+        lightbox.style.display = 'none';
+        lightboxVideo.pause();
+        lightboxVideo.src = '';
+      }
+    });
+  </script>
+
+</body>
+</html>

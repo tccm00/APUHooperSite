@@ -1,0 +1,173 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fan Zone</title>
+  <link rel="stylesheet" href="../css/fan.css">
+  <link rel="stylesheet" href="../css/bodystyle.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #ffffff;
+    }
+    .hero {
+      background: url('../images/basketball-hero.png') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    h2 {
+      color: #002d62;
+    }
+    h1 {
+      color: #F0F0F0;
+    }
+    .center-content {
+      text-align: center;
+      margin: 20px auto;
+    }
+    .btn {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px 20px;
+      background: #007bff;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    form {
+      display: flex;
+      justify-content: center;
+      margin: 10px;
+    }
+    input[type="text"] {
+      padding: 8px;
+      width: 250px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    button {
+      padding: 8px 16px;
+      margin-left: 8px;
+      background: #e63946;
+      color: white;
+      border: none;
+      border-radius: 4px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #002d62;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">
+      <img src="../images/southern-tigers-logo.png" alt="Southern Tigers Logo">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="team-roster.html">Team</a></li>
+        <li><a href="community.html">Community</a></li>
+        <li><a href="fan-zone.html">Fan Club</a></li>
+        <li><a href="Achievements.html">Achievements</a></li>
+        <li><a href="team-videos.html">Video</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+        <li><a href="DrillsAndRules.html">Drills And Rules</a></li>
+        <li><a href="join.html">Join</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>Welcome to the Fan Zone</h1>
+    <p>Download posters, chant with us, and show your love!</p>
+  </div>
+
+  <h2 class="center-content">Fan Zone</h2>
+
+  <h2 class="center-content">Submit Your Chant</h2>
+  <form id="chantForm">
+    <input type="text" id="chantInput" placeholder="Type your chant..." required>
+    <button type="submit">Submit</button>
+  </form>
+
+  <div id="chantWall" class="center-content">
+    <h3>Fan Chants:</h3>
+    <ul id="chantList"></ul>
+  </div>
+  
+  <h2 class="center-content">Download Posters</h2>
+  <div class="center-content">
+    <a href="../images/southerntigers-poster1.png" download class="btn">🏀 Download Poster 1</a>
+    <a href="../images/southerntigers-poster2.png" download class="btn">🔥 Download Poster 2</a>
+  </div>
+
+ <h2 class="center-content">Fan & Team Gallery</h2>
+<div class="gallery">
+  <a href="team-photos.html">
+    <img src="../images/team1.jpg" alt="Team photo 1">
+  </a>
+  <a href="team-photos.html">
+    <img src="../images/fans1.jpg" alt="Fans cheering">
+  </a>
+  <a href="team-photos.html">
+    <img src="../images/team2.jpg" alt="Team photo 2">
+  </a>
+  <a href="team-photos.html">
+    <img src="../images/fans2.jpg" alt="Fans waving flags">
+  </a>
+</div>
+
+
+<h2 class="center-content">Instagram Highlights</h2>
+
+<div style="display: flex; justify-content: center; margin: 20px 0;">
+  <blockquote 
+    class="instagram-media" 
+    data-instgrm-permalink="https://www.instagram.com/reel/DEt-A9pvgXM/" 
+    data-instgrm-version="14" 
+    style="max-width: 320px; min-width: 320px; margin: 0 auto; border: none;">
+  </blockquote>
+</div>
+
+<script async src="https://www.instagram.com/embed.js"></script>
+
+  <h2 class="center-content">Match Highlight Video</h2>
+  <div class="center-content">
+<iframe width="560" height="315" 
+  src="https://www.youtube.com/embed/AwBPBc0l8-o?si=kHQVEB3ARCg5BSP0&amp;start=1804" 
+  title="YouTube video player" 
+  frameborder="0" 
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+  referrerpolicy="strict-origin-when-cross-origin" 
+  allowfullscreen>
+</iframe>
+
+
+  </div>
+
+  <footer>
+    <p>📣 Keep cheering, keep dunking. Go Tigers!</p>
+  </footer>
+
+  <script src="../js/fan.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join the Club - Southern Tigers</title>
+  <link rel="stylesheet" href="../css/bodystyle.css">
+  <script>
+    function validateForm() {
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const reason = document.getElementById("reason").value.trim();
+
+      if (!name || !email.includes("@") || !reason) {
+        alert("Please fill all fields correctly.");
+        return false;
+      }
+      return true;
+    }
+  </script>
+</head>
+<body style="background: linear-gradient(to right, #e6f0ff, #ffffff); font-family: 'Segoe UI', sans-serif; margin: 0; padding: 0;">
+
+  <!-- Navigation Bar -->
+  <header>
+    <div class="logo">
+      <img src="../images/southern-tigers-logo.png" alt="Southern Tigers Logo">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="team-roster.html">Team</a></li>
+        <li><a href="community.html">Community</a></li>
+        <li><a href="fan-zone.html">Fan Club</a></li>
+        <li><a href="Achievements.html">Achievements</a></li>
+        <li><a href="team-videos.html">Video</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+        <li><a href="DrillsAndRules.html">Drills And Rules</a></li>
+        <li><a href="join.html">Join</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Join the Club Content -->
+  <div style="text-align: center; padding: 40px 20px;">
+    <h1 style="color: #00529B; font-size: 36px;">📝 Join the Club</h1>
+    <p style="font-size: 18px; color: #333;">Become a part of our vibrant art and recreation student community!</p>
+  </div>
+
+  <form onsubmit="return validateForm()" 
+        style="max-width: 600px; margin: auto; background: #ffffff; padding: 30px; border-radius: 12px; box-shadow: 0 8px 20px rgba(0,0,0,0.1);">
+
+    <label for="name" style="font-weight: bold; display: block; margin-bottom: 6px;">Full Name</label>
+    <input type="text" id="name" name="name" placeholder="Your full name"
+           style="width: 100%; padding: 12px; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 6px;">
+
+    <label for="email" style="font-weight: bold; display: block; margin-bottom: 6px;">Email Address</label>
+    <input type="email" id="email" name="email" placeholder="example@domain.com"
+           style="width: 100%; padding: 12px; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 6px;">
+
+    <label for="reason" style="font-weight: bold; display: block; margin-bottom: 6px;">Why do you want to join?</label>
+    <textarea id="reason" rows="4" placeholder="Share your interest..."
+              style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 6px; margin-bottom: 25px;"></textarea>
+
+    <div style="text-align: center;">
+      <input type="submit" value="Join Now"
+             style="background-color: #00529B; color: white; padding: 12px 30px; border: none; border-radius: 6px; font-size: 16px; cursor: pointer;">
+    </div>
+  </form>
+
+  <div style="text-align: center; margin-top: 40px; color: #888;">
+    <p>&copy; 2025 Recreation Club | Designed with 💙 for students</p>
+  </div>
+
+</body>
+</html>

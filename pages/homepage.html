@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Southern Tigers Basketball Club</title>
+  <link rel="stylesheet" href="../css/bodystyle.css">
+  <style>
+    .about {
+      padding: 40px 20px;
+      background: #ffffff;
+      text-align: center;
+      opacity: 0;
+      transform: translateY(50px);
+      transition: opacity 1s ease-out, transform 1s ease-out;
+    }
+
+    .about.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .about h2 {
+      color: #001F54;
+    }
+
+    .about p {
+      max-width: 600px;
+      margin: 10px auto;
+    }
+
+    .about img {
+      width: 80%;
+      max-width: 400px;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="logo">
+      <img src="../images/southern-tigers-logo.png" alt="Southern Tigers Logo">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="team-roster.html">Team</a></li>
+        <li><a href="community.html">Community</a></li>
+        <li><a href="fan-zone.html">Fan Club</a></li>
+        <li><a href="Achievements.html">Achievements</a></li>
+        <li><a href="team-videos.html">Video</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+        <li><a href="DrillsAndRules.html">Drills And Rules</a></li>
+        <li><a href="join.html">Join</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Slider -->
+  <section class="hero">
+    <div class="slider">
+      <img src="../images/slider1.jpg" alt="Action 1" class="slide active">
+      <img src="../images/slider2.jpg" alt="Action 2" class="slide">
+      <img src="../images/slider3.jpg" alt="Action 3" class="slide">
+    </div>
+    <div class="hero-text">
+      <h1>Welcome to the Southern Tigers</h1>
+      <p>Join our journey. Support. Play. Win.</p>
+      <a href="#" class="btn">Join Now</a>
+      <a href="#" class="btn secondary">See Team</a>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <section class="highlights">
+    <h2>Upcoming Matches & Events</h2>
+    <div class="highlight-cards">
+      <div class="card">
+        <h3>Next Match</h3>
+        <p>Southern Tigers vs Rivals - July 10</p>
+        <a href="#">Buy Tickets</a>
+      </div>
+      <div class="card">
+        <h3>Community Camp</h3>
+        <p>July 15 - Open for all ages</p>
+        <a href="#">Register</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section class="about" id="about">
+    <h2>About Johor Southern Tigers</h2>
+    <p>The Johor Southern Tigers are more than a basketball club — we are a family united by passion and determination. Founded in 2010, our club has grown into a symbol of excellence in regional sports.</p>
+    <p><strong>Mission:</strong> To inspire youth and promote teamwork through basketball.</p>
+    <p><strong>Vision:</strong> To be the leading sports club fostering talent and community spirit.</p>
+    <p><strong>Why join us?</strong> Experience top-tier coaching, lifelong friendships, and unforgettable moments on and off the court.</p>
+    <img src="../images/team-photo.jpg" alt="Johor Southern Tigers Team Photo">
+  </section>
+
+  <!-- Club Media -->
+<section class="club-media">
+  <h2>Club Media</h2>
+  <div class="media-grid">
+    <div class="media-card">
+      <img src="../images/media1.jpg" alt="Media 1">
+      <span class="photo-count">9 Photos</span>
+    </div>
+    <div class="media-card">
+      <img src="../images/media2.jpg" alt="Media 2">
+      <span class="photo-count">10 Photos</span>
+    </div>
+    <div class="media-card">
+      <img src="../images/media3.jpg" alt="Media 3">
+      <span class="photo-count">12 Photos</span>
+    </div>
+    <div class="media-card">
+      <img src="../images/media4.jpg" alt="Media 4">
+      <span class="photo-count">12 Photos</span>
+    </div>
+    <div class="media-card">
+      <img src="../images/media5.jpg" alt="Media 5">
+      <span class="photo-count">13 Photos</span>
+    </div>
+    <div class="media-card">
+      <img src="../images/media6.jpg" alt="Media 6">
+      <span class="photo-count">11 Photos</span>
+    </div>
+    <div class="media-card">
+      <img src="../images/media7.jpg" alt="Media 7">
+      <span class="photo-count">21 Photos</span>
+    </div>
+    <div class="media-card">
+      <img src="../images/media8.jpg" alt="Media 8">
+      <span class="photo-count">19 Photos</span>
+    </div>
+  </div>
+  <a href="team-photos.html" class="see-all">See All Media ➤</a>
+</section>
+
+
+  <script src="../js/script.js"></script>
+  <script>
+    // Scroll animation for About Us
+    window.addEventListener('scroll', function() {
+      const aboutSection = document.getElementById('about');
+      const rect = aboutSection.getBoundingClientRect();
+      if (rect.top < window.innerHeight - 100) {
+        aboutSection.classList.add('visible');
+      }
+    });
+  </script>
+
+</body>
+</html>

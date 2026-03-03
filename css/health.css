@@ -1,0 +1,111 @@
+﻿body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f5f5f5;
+  color: #333;
+  text-align: center;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f5f5f5;
+  color: #333;
+  text-align: center;
+}
+
+.hero {
+  background: url('../images/basketball-hero.png'), red; 
+  background-size: cover;
+  height: 300px;
+  color: white;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 1rem;
+  box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.4);
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 36px;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 24px;
+  color: #34495e;
+  margin-bottom: 10px;
+}
+
+.toggle-btn {
+  background-color: #3498db;
+  color: white;
+  font-size: 16px;
+  padding: 8px 15px;
+  border: none;
+  cursor: pointer;
+}
+
+.content-box {
+  display: none;
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #ddeaf6;
+  text-align: left;
+}
+
+.banner-img {
+  width: 100%;
+  height: 200px;
+  margin-bottom: 20px;
+}
+
+.row {
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.activity {
+  width: 45%;
+  float: left;
+  margin: 10px 2.5%;
+  text-align: center;
+}
+
+.activity-img {
+  width: 100%;
+  height: 150px;
+}
+
+.activity p {
+  margin-top: 5px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+@media screen and (max-width: 600px) {
+  .activity {
+    width: 100%;
+    float: none;
+    margin: 10px 0;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+}
